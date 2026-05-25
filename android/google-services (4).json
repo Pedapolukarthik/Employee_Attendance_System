@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431155800402",
+    "project_id": "employee-attedance",
+    "storage_bucket": "employee-attedance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431155800402:android:898837df1a5ba7f34bf28b",
+        "android_client_info": {
+          "package_name": "com.attendance.employee.employee_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiJdPZKKirXgqD8dgXe4kA4TsI7eXQ-g4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
